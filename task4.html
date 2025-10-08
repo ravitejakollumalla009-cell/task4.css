@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0px;
+        }
+        .ab .bc{
+            display: inline-block;
+        }
+        .ab>h4{
+            display: inline-block;
+        }
+        .bc{
+            display:inline-block;
+        }
+        .bc>p{
+            display: inline-block;
+        }
+        .bc{
+            margin-left: 900px;
+            padding-left:15px;
+        }
+        .ab{
+            position:fixed;
+            background-color: beige;
+            width:100%
+        }
+        .parent>img{
+            position:relative;
+            z-index:-10;
+            width:100%
+        }
+        .parent>h1{
+            position:absolute;
+            top:400px;
+            left:600px;
+        }
+        .parent1,.parent2,.xyz{
+            text-align: center;
+        }
+        .child{
+            display:inline-block;
+            position: relative;
+            
+        }
+        .child>h3{
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            background-color: black;
+            color: whitesmoke;
+        }
+        .child2{
+            display:inline-block;
+            position:relative;
+        }
+        .child2>h3{
+            position:absolute;
+            top:0px;
+            left:0px;
+            background-color: black;
+            color: whitesmoke;
+        }
+        .child3{
+            display:inline-block;
+        }
+        .button1{
+            background-color: black;
+            color: whitesmoke;
+        }
+        .but{
+            background-color: aqua;
+            width: 300px;
+            height:30px;
+        }
+        .imag>img{
+            width:100%
+        }
+        .con{
+            width:100%
+        }
+    </style>
+</head>
+<body>
+    <div class="ab">
+    <h4>BR Architect</h4>
+    <div class="bc">
+        <p>Projects</p>
+        <p>About</p>
+        <p>contact</p>
+       </div>
+    </div>
+    <div class="parent">
+        <img src="https://www.w3schools.com/w3images/architect.jpg" width="1245" height="900">
+        <h1><span style="background-color: whitesmoke;">BR</span> Architects</h1>
+    </div>
+    <h1>&nbsp;</h1>
+    <h3>PROJECTS</h3>
+    <h1>&nbsp;</h1>
+    <div class="parent1">
+        <div class="child">
+            <img src="https://www.w3schools.com/w3images/house5.jpg" text-aligin:center width="300" height="200">
+            <h3>Summer House</h3>
+            </div>
+            <div class="child">
+            <img src="https://www.w3schools.com/w3images/house2.jpg" text-align:center width="300" height="200">
+            <h3>Brick House</h3>
+            </div>
+            <div class="child">
+            <img src="https://www.w3schools.com/w3images/house3.jpg"  text-align:center width="300" height="200">
+            <h3>Renovated</h3>
+            </div>
+            <div class="child">
+            <img src="https://www.w3schools.com/w3images/house4.jpg" text-align:center  width="300" height="200">
+            <h3>Barn House</h3>
+            </div>
+    </div>
+    <h1>&nbsp;</h1>
+    <div class="parent2">
+        <div class="child2">
+            <img src="https://www.w3schools.com/w3images/house2.jpg" width="300" height="200">
+            <h3>Summer House</h3>
+            </div>
+            <div class="child2">
+            <img src="https://www.w3schools.com/w3images/house5.jpg" width="300" height="200">
+            <h3>Brick House</h3>
+            </div>
+            <div class="child2">
+            <img src="https://www.w3schools.com/w3images/house4.jpg" width="300" height="200">
+            <h3>Renovated</h3>
+            </div>
+            <div class="child2">
+            <img src="https://www.w3schools.com/w3images/house3.jpg" width="300" height="200">
+            <h3>Barn House</h3>
+            </div>
+        </div>
+    </div>
+    <h1>&nbsp;</h1>
+    <h1>&nbsp;</h1>
+    <h3>ABOUT</h3>
+    <h1>&nbsp;</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna
+         aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+         Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur 
+         adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+         exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <h1>&nbsp;</h1>
+    <div class="xyz">
+        <div class="child3">
+            <img src="https://www.w3schools.com/w3images/team2.jpg" width="300" height="200">
+            <h3>John Doe</h3>
+            <b>CEO & Founder</b>
+            <p>Phasellus eget enim eu lectus<br>faucibus vestibulum. Suspendisse<br>sodales pellentesque elementum.</p>
+            <button class="but">
+                Contact    
+            </button>
+        </div>
+        <div class="child3">
+            <img src="https://www.w3schools.com/w3images/team1.jpg" width="300" height="200">
+            <h3>Jane Doe</h3>
+            <b>Architect</b>
+            <p>Phasellus eget enim eu lectus<br>faucibus vestibulum. Suspendisse<br> sodales pellentesque elementum.</p>
+            <button class="but">
+                Contact
+            </button>
+            </div>
+                    <div class="child3">
+            <img src="https://www.w3schools.com/w3images/team3.jpg" width="300" height="200">
+            <h3>Mike Ross</h3>
+            <b>Architect</b>
+            <p>Phasellus eget enim eu lectus<br>faucibus vestibulum. Suspendisse<br> sodales pellentesque elementum.</p>
+            <button class="but">
+                Contact
+            </button>
+            </div>
+            <div class="child3">
+            <img src="https://www.w3schools.com/w3images/team4.jpg" width="300" height="200">
+            <h3>Dan Star</h3>
+            <b>Architect</b>
+            <p>Phasellus eget enim eu lectus<br>faucibus vestibulum. Suspendisse<br> sodales pellentesque elementum.</p>
+            <button class="but">
+                Contact
+            </button>
+        </div>
+        <h1>&nbsp;</h1>
+        <h1>&nbsp;</h1>
+    </div>
+    <div class="con">
+    <h3>CONTACT</h3>
+    <P>Lets get in touch and talk about your next project.</P>
+     <form action="">
+        <input type="text" placeholder="Name" style="width:1230px" height="90px"><br>
+        <p>&nbsp;</p>
+        <input type="text" placeholder="Email" style="width:1230px" height="90px"><br>
+        <p>&nbsp;</p>
+        <input type="text" placeholder="Subject" style="width:1230px"height="90px"><br>
+        <p>&nbsp;</p>
+        <input type="text" placeholder="Comment" style="width:1230px"height="90px"><br>
+        <p>&nbsp;</p>
+        <button class="button1">
+                SEND MESSAGE
+            </button>
+        </div>
+     </form>
+     <h1>&nbsp;</h1>
+     <div class="imag">
+     <img src="https://www.w3schools.com/w3images/map.jpg" width="1245" height="900">
+     </div>
+</body>
+</html>
